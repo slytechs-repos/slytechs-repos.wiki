@@ -6,13 +6,19 @@ Welcome to the slytechs-repos wiki!
 
 | Date       | Module         | Version        | Minimum JDK | Other Information |
 |------------|----------------|----------------|-------------|-------------------|
-| 2023-07-14 | core-protocols | v1.0.0         | 20          |                   |
-| 2023-07-14 | jnetpcap-pro   | v1.0.0         | 20          |                   |
-| 2023-07-14 | jnetpcap       | v2.0.0         | 20          |                   |
-| 2023-07-10 | core-protocols | v1.0.0-rc.1    | 20          |                   |
-| 2023-07-10 | jnetpcap-pro   | v1.0.0-rc.1    | 20          |                   |
-| 2023-07-10 | jnetpcap       | v2.0.0-rc.1    | 20          |                   |
-| 2023-07-10 | jnetpcap       | v2.0.0-alpha.3 | 19 only     |                   |
+| 2023-09-07 | jnetntapi      | v1.0           | 20          |                   |
+| 2023-09-01 | jnetntapi      | v1.0-rc.1      | 20          |                   |
+| 2023-09-01 | core-protocols | v1.2           | 20          |                   |
+| 2023-09-01 | jnetpcap-pro   | v1.2           | 20          |                   |
+| 2023-08-01 | core-protocols | v1.1           | 20          |                   |
+| 2023-08-01 | jnetpcap-pro   | v1.1           | 20          |                   |
+| 2023-07-21 | core-protocols | v1.0           | 20          |                   |
+| 2023-07-21 | jnetpcap-pro   | v1.0           | 20          |                   |
+| 2023-07-21 | jnetpcap       | v2.0           | 20          |                   |
+| 2023-07-14 | core-protocols | v1.0-rc.1      | 20          |                   |
+| 2023-07-14 | jnetpcap-pro   | v1.0-rc.1      | 20          |                   |
+| 2023-07-14 | jnetpcap       | v2.0.0-rc.1    | 20          |                   |
+| 2023-07-14 | jnetpcap       | v2.0.0-alpha.3 | 19 only     |                   |
 
 ### Released
 
