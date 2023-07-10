@@ -6,18 +6,24 @@ Welcome to the slytechs-repos wiki!
 
 | Date       | Module         | Version        | Minimum JDK | Other Information |
 |------------|----------------|----------------|:-----------:|-------------------|
-| 2023-09-01 | jnetntapi      | v1.0           | JDK 20      |                   |
-| 2023-09-01 | core-protocols | v1.2           | JDK 20      |                   |
-| 2023-09-01 | jnetpcap-pro   | v1.2           | JDK 20      |                   |
-| 2023-08-01 | core-protocols | v1.1           | JDK 20      |                   |
-| 2023-08-01 | jnetpcap-pro   | v1.1           | JDK 20      |                   |
-| 2023-07-21 | core-protocols | v1.0           | JDK 20      | Stable            |
-| 2023-07-21 | jnetpcap-pro   | v1.0           | JDK 20      | Stable            |
-| 2023-07-21 | jnetpcap       | v2.0           | JDK 20      | Stable            |
-| 2023-07-14 | core-protocols | v1.0-rc.1      | JDK 20      |                   |
-| 2023-07-14 | jnetpcap-pro   | v1.0-rc.1      | JDK 20      |                   |
-| 2023-07-14 | jnetpcap       | v2.0.0-rc.1    | JDK 20      |                   |
-| 2023-07-14 | jnetpcap       | v2.0.0-alpha.3 | JDK 19      |                   |
+| 2024-04-01 | jnetntapi      | v1.7.0         | JDK 22      | Stable            |
+| 2024-04-01 | core-protocols | v1.9.0         | JDK 22      | Stable            |
+| 2024-04-01 | jnetpcap-pro   | v1.9.0         | JDK 22      | Stable            |
+| 2023-10-01 | jnetntapi      | v1.1.0         | JDK 21      | Stable            |
+| 2023-10-01 | core-protocols | v1.3.0         | JDK 21      | Stable            |
+| 2023-10-01 | jnetpcap-pro   | v1.3.0         | JDK 21      | Stable            |
+| 2023-09-01 | jnetntapi      | v1.0.0         | JDK 20      | Stable            |
+| 2023-09-01 | core-protocols | v1.2.0         | JDK 20      | Stable            |
+| 2023-09-01 | jnetpcap-pro   | v1.2.0         | JDK 20      | Stable            |
+| 2023-08-01 | core-protocols | v1.1.0         | JDK 20      | Stable            |
+| 2023-08-01 | jnetpcap-pro   | v1.1.0         | JDK 20      | Stable            |
+| 2023-07-21 | core-protocols | v1.0.0         | JDK 20      | Stable            |
+| 2023-07-21 | jnetpcap-pro   | v1.0.0         | JDK 20      | Stable            |
+| 2023-07-21 | jnetpcap       | v2.0.0         | JDK 20      | Stable            |
+| 2023-07-14 | core-protocols | v1.0.0-rc.1    | JDK 20      | Pre-release       |
+| 2023-07-14 | jnetpcap-pro   | v1.0.0-rc.1    | JDK 20      | Pre-release       |
+| 2023-07-14 | jnetpcap       | v2.0.0-rc.1    | JDK 20      | Pre-release       |
+| 2023-07-14 | jnetpcap       | v2.0.0-alpha.3 | JDK 19      | Pre-release       |
 
 ### Released
 
