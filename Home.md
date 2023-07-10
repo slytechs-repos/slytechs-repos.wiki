@@ -6,9 +6,9 @@ Welcome to the slytechs-repos wiki!
 
 | Date       | Module         | Version        | Minimum JDK | Other Information |
 |------------|----------------|----------------|:-----------:|-------------------|
-| 2024-04-01 | jnetntapi      | v1.7.0         | JDK 22      | Stable            |
-| 2024-04-01 | core-protocols | v1.9.0         | JDK 22      | Stable            |
-| 2024-04-01 | jnetpcap-pro   | v1.9.0         | JDK 22      | Stable            |
+| 2024-04-01 | jnetntapi      | v1.7.0         | JDK 22?     | Stable            |
+| 2024-04-01 | core-protocols | v1.9.0         | JDK 22?     | Stable            |
+| 2024-04-01 | jnetpcap-pro   | v1.9.0         | JDK 22?     | Stable            |
 | 2023-10-01 | jnetntapi      | v1.1.0         | JDK 21      | Stable            |
 | 2023-10-01 | core-protocols | v1.3.0         | JDK 21      | Stable            |
 | 2023-10-01 | jnetpcap-pro   | v1.3.0         | JDK 21      | Stable            |
