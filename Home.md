@@ -1,9 +1,8 @@
 # Welcome to the Sly Technologies Repos!
-
-## Getting Started
 Sly Technologies' software is a powerful and versatile network packet capture, analysis, and manipulation library written in Java, with certain parts in native C/C++ (installed optionally). It provides a variety of APIs for different purposes, including capturing, analyzing, and manipulating network packets.
 
-The software is modular, with several Java modules that can be used as the starting point for your applications. These modules provide different APIs for different purposes and implement different capabilities. Some modules are standalone, while others require other Sly Technologies modules to provide specific capabilities, such as support for high-level protocols.
+## Getting Started
+Sly Technologies software is modular, with several Java modules that can be used as the starting point for your applications. These modules provide different APIs for different purposes and implement different capabilities. Some modules are standalone, while others require other Sly Technologies modules to provide specific capabilities, such as support for high-level protocols.
 
 The software is designed to be scalable and extensible, and it can be used for a variety of purposes, including network troubleshooting, security analysis, and performance monitoring.
 
